@@ -7,7 +7,7 @@ export default function Logo() {
         <FileText className="size-5" aria-hidden="true" />
       </span>
       <span className="text-lg font-bold tracking-[-0.02em] text-slate-900">
-        InvoiceAI
+        Invoice<span className="text-indigo-600">AI</span>
       </span>
     </div>
   );

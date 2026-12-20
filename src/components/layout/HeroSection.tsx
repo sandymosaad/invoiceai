@@ -7,9 +7,11 @@ import Features from "./Features";
 import Pricing from "./Pricing";
 import FAQ from "./FAQ";
 import Footer from "./Footer";
+import Navbar from "./Navbar";
 
 export default function HeroSection() {
   return <div className="bg-[#f7f9fc]">
+    <Navbar />
     <section className="relative overflow-hidden bg-[#f7f9fc] px-6 py-16 text-[#172033] sm:px-10 lg:min-h-[720px] lg:py-24">
       <div className="pointer-events-none absolute left-[-10rem] top-[-12rem] size-[28rem] rounded-full bg-indigo-100/60 blur-3xl" />
       <div className="pointer-events-none absolute bottom-[-18rem] right-[-12rem] size-[34rem] rounded-full bg-violet-100/70 blur-3xl" />
