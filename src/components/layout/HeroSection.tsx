@@ -56,5 +56,26 @@ export default function HeroSection() {
     <Features />
     <Pricing />
     <FAQ />
+    <section className="mx-6 mb-10 overflow-hidden rounded-[2rem] bg-indigo-600 px-6 py-12 text-white sm:mx-10 lg:mx-auto lg:max-w-6xl lg:px-12">
+      <div className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
+        <div className="max-w-2xl">
+          <p className="text-xs font-bold uppercase tracking-[0.22em] text-indigo-100">
+            Ready to save hours?
+          </p>
+          <h2 className="mt-3 text-3xl font-bold tracking-[-0.035em] sm:text-4xl">
+            Your invoices, organized in seconds
+          </h2>
+          <p className="mt-4 max-w-xl text-base leading-7 text-indigo-100">
+            Join thousands of teams replacing manual entry with reliable AI extraction.
+          </p>
+        </div>
+        <Link
+          href="/register"
+          className="inline-flex h-12 shrink-0 items-center rounded-xl bg-white px-6 text-sm font-bold text-indigo-600 shadow-sm transition hover:bg-indigo-50"
+        >
+          Start processing free
+        </Link>
+      </div>
+    </section>
  </div>
 }
