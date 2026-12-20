@@ -1,6 +1,8 @@
 import Link from "next/link";
 import FAQCard from "../ui/FAQCard";
 
+const contactLink = "mailto:hello@invoiceai.com";
+
 const questions = [
   {
     id: 1,
@@ -48,7 +50,7 @@ export default function FAQ() {
       <div className="mx-auto mt-8 flex max-w-3xl flex-col items-center justify-between gap-4 rounded-2xl border border-slate-200 bg-white px-6 py-5 text-center sm:flex-row sm:text-left">
         <p className="text-sm font-semibold text-slate-700">Still have questions?</p>
         <Link
-          href="/contact"
+          href={contactLink}
           className="inline-flex h-10 items-center rounded-xl bg-slate-900 px-5 text-sm font-bold text-white transition hover:bg-indigo-600"
         >
           Contact us

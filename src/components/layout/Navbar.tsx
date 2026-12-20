@@ -1,7 +1,13 @@
+"use client";
+
+import { Menu, X } from "lucide-react";
 import Link from "next/link";
+import { useState } from "react";
 import Logo from "../ui/Logo";
 
 export default function Navbar() {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+
   return (
     <nav
       aria-label="Main navigation"
@@ -37,8 +43,37 @@ export default function Navbar() {
           >
             Get started
           </Link>
+          <button
+            type="button"
+            className="flex size-10 items-center justify-center rounded-xl text-slate-700 md:hidden"
+            aria-label={isMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+            aria-expanded={isMenuOpen}
+            aria-controls="mobile-navigation"
+            onClick={() => setIsMenuOpen((open) => !open)}
+          >
+            {isMenuOpen ? <X className="size-5" aria-hidden="true" /> : <Menu className="size-5" aria-hidden="true" />}
+          </button>
         </div>
       </div>
+
+      {isMenuOpen && (
+        <div id="mobile-navigation" className="border-t border-slate-200/80 bg-[#f7f9fc] px-6 py-4 md:hidden">
+          <div className="mx-auto flex max-w-6xl flex-col gap-1">
+            <Link href="#features" onClick={() => setIsMenuOpen(false)} className="rounded-lg px-3 py-3 text-sm font-medium text-slate-600 hover:bg-white hover:text-indigo-600">
+              Features
+            </Link>
+            <Link href="#pricing" onClick={() => setIsMenuOpen(false)} className="rounded-lg px-3 py-3 text-sm font-medium text-slate-600 hover:bg-white hover:text-indigo-600">
+              Pricing
+            </Link>
+            <Link href="#faq" onClick={() => setIsMenuOpen(false)} className="rounded-lg px-3 py-3 text-sm font-medium text-slate-600 hover:bg-white hover:text-indigo-600">
+              FAQ
+            </Link>
+            <Link href="/login" onClick={() => setIsMenuOpen(false)} className="rounded-lg px-3 py-3 text-sm font-medium text-slate-600 hover:bg-white hover:text-indigo-600">
+              Log in
+            </Link>
+          </div>
+        </div>
+      )}
     </nav>
   );
 }

@@ -1,6 +1,8 @@
 import Link from "next/link";
 import Logo from "../ui/Logo";
 
+const contactLink = "mailto:hello@invoiceai.com";
+
 export default function Footer() {
   return (
     <footer className="border-t border-slate-200/80 bg-white">
@@ -15,12 +17,12 @@ export default function Footer() {
             <Link href="#features" className="transition hover:text-indigo-600">Features</Link>
             <Link href="#pricing" className="transition hover:text-indigo-600">Pricing</Link>
             <Link href="#faq" className="transition hover:text-indigo-600">FAQ</Link>
-            <Link href="/contact" className="transition hover:text-indigo-600">Contact</Link>
+            <Link href={contactLink} className="transition hover:text-indigo-600">Contact</Link>
           </nav>
         </div>
 
         <div className="mt-8 border-t border-slate-100 pt-6 text-sm text-slate-400">
-          © 2027 InvoiceAI, Inc.
+          © {new Date().getFullYear()} InvoiceAI, Inc.
         </div>
       </div>
     </footer>

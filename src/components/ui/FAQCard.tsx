@@ -2,7 +2,7 @@
 "use client";
 
 import { Minus, Plus } from "lucide-react";
-import { useState } from "react";
+import { useId, useState } from "react";
 
 type FAQCardProps = {
   question: string;
@@ -11,6 +11,7 @@ type FAQCardProps = {
 
 export default function FAQCard({ question, answer }: FAQCardProps) {
   const [isOpen, setIsOpen] = useState(false);
+  const answerId = useId();
 
   return (
     <article className="overflow-hidden rounded-2xl border border-slate-200/80 bg-white">
@@ -18,6 +19,7 @@ export default function FAQCard({ question, answer }: FAQCardProps) {
         type="button"
         className="flex w-full items-center justify-between gap-4 px-5 py-5 text-left"
         aria-expanded={isOpen}
+        aria-controls={answerId}
         onClick={() => setIsOpen((open) => !open)}
       >
         <h3 className="text-sm font-semibold text-slate-900 sm:text-base">{question}</h3>
@@ -30,7 +32,7 @@ export default function FAQCard({ question, answer }: FAQCardProps) {
         </span>
       </button>
       {isOpen && (
-        <p className="border-t border-slate-100 px-5 py-4 text-sm leading-6 text-slate-600">
+        <p id={answerId} className="border-t border-slate-100 px-5 py-4 text-sm leading-6 text-slate-600">
           {answer}
         </p>
       )}
