@@ -12,9 +12,9 @@ export default function Footer() {
           </div>
 
           <nav aria-label="Footer navigation" className="flex flex-wrap gap-x-6 gap-y-3 text-sm font-medium text-slate-600">
-            <Link href="/#pricing" className="transition hover:text-indigo-600">Pricing</Link>
-            <Link href="/#faq" className="transition hover:text-indigo-600">FAQ</Link>
-            <Link href="/#features" className="transition hover:text-indigo-600">Features</Link>
+            <Link href="#features" className="transition hover:text-indigo-600">Features</Link>
+            <Link href="#pricing" className="transition hover:text-indigo-600">Pricing</Link>
+            <Link href="#faq" className="transition hover:text-indigo-600">FAQ</Link>
             <Link href="/contact" className="transition hover:text-indigo-600">Contact</Link>
           </nav>
         </div>
