@@ -4,6 +4,7 @@ import SparklesIcon from "@/components/ui/SparklesIcon";
 import ArrowIcon from "@/components/ui/ArrowIcon";
 import CheckIcon from "@/components/ui/CheckIcon";
 import Features from "./Features";
+import Pricing from "./Pricing";
 
 export default function HeroSection() {
   return <div className="bg-[#f7f9fc]">
@@ -52,5 +53,6 @@ export default function HeroSection() {
       </div>
     </section>
     <Features />
+    <Pricing />
  </div>
 }
