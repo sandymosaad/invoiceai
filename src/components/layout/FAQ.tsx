@@ -26,7 +26,7 @@ const questions = [
 
 export default function FAQ() {
   return (
-    <section className="mx-auto max-w-6xl px-6 pb-24 pt-16 sm:px-10 sm:pb-28 sm:pt-20">
+    <section id="faq" className="mx-auto max-w-6xl scroll-mt-20 px-6 pb-24 pt-16 sm:px-10 sm:pb-28 sm:pt-20">
       <div className="mx-auto max-w-2xl text-center">
         <p className="text-xs font-bold uppercase tracking-[0.22em] text-indigo-600">
           FAQ

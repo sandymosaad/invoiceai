@@ -5,7 +5,7 @@ import SparklesIcon from "../ui/SparklesIcon";
 
 export default function Features() {
   return (
-    <section className="mx-auto mt-20 max-w-6xl border-t border-slate-200/80 px-6 pb-16 pt-16 sm:mt-24 sm:px-10 sm:pt-20">
+    <section id="features" className="mx-auto mt-20 max-w-6xl border-t border-slate-200/80 px-6 pb-16 pt-16 sm:mt-24 sm:px-10 sm:pt-20">
       <div className="mx-auto max-w-2xl text-center">
         <p className="text-xs font-bold uppercase tracking-[0.22em] text-indigo-600">
           How it works
